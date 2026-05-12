@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TechStock.Console/TechStock.Console.csproj" />
+  <Project Path="TechStock.Core/TechStock.Core.csproj" />
+  <Project Path="TechStock.Data/TechStock.Data.csproj" />
+</Solution>
